@@ -86,10 +86,10 @@
           </dl>
         </section>
         <section class="stage" id="inspection">
-          <div class="head"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12s3.5-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.5 6.5-9.5 6.5S2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/></svg><h2>Inspection</h2><span class="num">01</span><span class="role-tag">role: inspector</span></div>
+          <div class="head"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12s3.5-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.5 6.5-9.5 6.5S2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/></svg><h2>Inspection</h2><span class="num">01</span><span class="role-tag">role: <a href="https://agentroles.ai/inspector.html">inspector</a></span></div>
           <p class="why">Nobody can decide whether to let an agent in until somebody reads what it would do. An agent built in this lifecycle skips it, because Review and Security review already say the same.</p>
           <dl>
-            <dt>Role</dt><dd>inspector</dd>
+            <dt>Role</dt><dd><a href="https://agentroles.ai/inspector.html">inspector</a></dd>
             <dt>Given</dt><dd>an outside agent's code at a named commit, and its agent card if it has one</dd>
             <dt>Hands back</dt><dd>the <a href="assets.html#inspection-report">inspection report</a>, tied to its source (the repository and the commit digest), with no verdict, in five parts:<ul class="handlist"><li>what it does: each thing the agent offers, with what it takes and what it hands back</li><li>systems: each system the code reads, marked Required, Optional, or any one of these, with what the company must supply for it</li><li>risks: what it could reach, spend, send or change, each naming its place in the code</li><li>tests: the tests it has, and what they cover</li><li>portability: what ties it to one harness, model or platform, and what moving it would lose</li></ul></dd>
             <dt>Done when</dt><dd>every system the code reads is listed with what it needs, every risk names its place in the code, and nothing was run</dd>
@@ -212,10 +212,10 @@
           </dl>
         </section>
         <section class="stage" id="admission">
-          <div class="head"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21h16"/><path d="M6.5 21V4h11v17"/><path d="M14.5 12.5h.01"/></svg><h2>Admission</h2><span class="num">12</span><span class="role-tag">role: admission checker</span></div>
+          <div class="head"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21h16"/><path d="M6.5 21V4h11v17"/><path d="M14.5 12.5h.01"/></svg><h2>Admission</h2><span class="num">12</span><span class="role-tag">role: <a href="https://agentroles.ai/admission-checker.html">admission checker</a></span></div>
           <p class="why">Every agent comes in the same way, whoever built it. An outside agent is admitted twice, first for a trial and then to go live; one built in this lifecycle may skip the trial. The admission checker checks and records, and Deploy carries out the result.</p>
           <dl>
-            <dt>Role</dt><dd>admission checker</dd>
+            <dt>Role</dt><dd><a href="https://agentroles.ai/admission-checker.html">admission checker</a></dd>
             <dt>Given</dt><dd>the <a href="assets.html#inspection-report">inspection report</a>, or for an agent built in this lifecycle its review findings and security statement; the company's admission rules; and the agent owner's decision</dd>
             <dt>Hands back</dt><dd>a signed <a href="assets.html#admission-record">admission record</a>, of one of two kinds:<ul class="handlist"><li>for a trial: a test environment only, with its outputs held aside and limited outside access</li><li>to go live: the agent let in, with its owner, its way in and the rules it runs under; or turned away, with the reasons, and then it stays out at that version</li></ul></dd>
             <dt>Done when</dt><dd>every admission rule is marked passed or failed, with the line of the report behind it, and the owner's yes or no is recorded with who and when</dd>
